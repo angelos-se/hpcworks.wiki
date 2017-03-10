@@ -5,6 +5,8 @@ I work as an HPC admin mostly running CentOS/RHEL systems, we also depend heavil
 (List not in particular order now... hopefully I can order them according to importance during future clean up.)
 
 # Topics #
+0. NTP  
+    Clustered environment, first thing first and saves you lots of trouble.
 0. Kernel Same-page Merging (host/vm)  
     Disable this on both host & vm: This is useful on general purpose systems, not so on HPC systems. It causes delay while kernel scans pages for merging and page fault when pages are modified.
 0. Transparent Huge Page  
