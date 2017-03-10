@@ -20,3 +20,5 @@ I work as an HPC admin mostly running CentOS/RHEL systems, we also depend heavil
     Enable compile time support for cgroup, pam
 0. SE Linux
     Disable this on vm and host, if you use FUSE or Lustre or any other clustered file system. If you do pure NFS then you probably can leave it on, but still much less trouble if you disable it.
+0. SR-IOV  
+    Added kernel command line: intel_iommu=on
